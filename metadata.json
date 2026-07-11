@@ -1,0 +1,6 @@
+{
+  "name": "One Leads - Extrator Google Maps",
+  "description": "Extraia contatos do Google Maps em tempo real por segmento e cidade, gerencie seus leads e exporte-os organizados por categoria diretamente para o Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
